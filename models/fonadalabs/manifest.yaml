@@ -1,6 +1,6 @@
 version: 1.2.1
 type: plugin
-author: "hiyaa-atFonada"
+author: "hiyaa-atfonada"
 name: "fonadalabs"
 description:
   en_US: FonadaLabs Kapture V3 speech-to-text models.
